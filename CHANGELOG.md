@@ -1,5 +1,11 @@
 # Changements
 
+## 1.6.0 — 16 décembre 2026
+
+- Défi hebdomadaire hors ligne avec une grille par jeu.
+- Mode détente sans chronomètre ni classement solo.
+- Sauvegardes compatibles avec la progression hebdomadaire.
+
 ## 1.5.0 — 22 novembre 2026
 
 - Les mots fléchés ont maintenant des définitions et des flèches intégrées aux cases ; les mots croisés gardent leur liste de définitions séparée.
