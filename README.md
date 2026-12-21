@@ -1,8 +1,14 @@
-# Le Cercle des jeux — version 1.6.0
+# Le Cercle des jeux — version 1.7.0
 
-Jeu de réflexion en français : sudoku, mots croisés, mots fléchés, mots mêlés et mémory. Les niveaux solo fonctionnent hors ligne ; les comptes et classements en ligne sont facultatifs.
+Sept jeux de réflexion en français : sudoku, mots croisés, mots fléchés, mots mêlés, mémory, taquin et démineur. Les niveaux solo fonctionnent hors ligne. Les comptes et classements en ligne sont facultatifs.
 
 ![Aperçu du menu d’accueil du jeu](LeCercleDesJeux-accueil-3d-v1.2.0.png)
+
+## Version 1.7.0
+
+- Taquin : rangez les tuiles en les faisant glisser vers la case vide.
+- Démineur : découvrez les cases sûres et posez des drapeaux pour marquer les mines présumées.
+- Les deux jeux rejoignent le défi de la semaine et proposent trois difficultés, le mode détente, des indices et la reprise de partie.
 
 ## Version 1.6.0
 
@@ -20,10 +26,11 @@ Jeu de réflexion en français : sudoku, mots croisés, mots fléchés, mots mê
 ## Télécharger
 
 - [EXE d’essai Windows x64 et fichiers nécessaires](https://github.com/loictinant/Le-Cercle-Des-Jeux/releases/tag/v1.5.0-essai)
+- [Sources de la version 1.7.0](LeCercleDesJeux-GitHubSource-v1.7.0.zip)
 - [Sources de la version 1.6.0](LeCercleDesJeux-GitHubSource-v1.6.0.zip)
 - [Sources Windows, Android, API PHP/MySQL et guide de base de données](LeCercleDesJeux-GitHubSource-v1.5.0.zip)
 - [Toutes les versions et captures d’écran](https://github.com/loictinant/Le-Cercle-Des-Jeux/releases)
 
-La version Microsoft Store 1.5.0 a été envoyée en certification. Elle sera publiée automatiquement si elle est approuvée par Microsoft. La version actuellement disponible dans le Store reste la précédente jusqu’à la fin de cette certification.
+[Le Cercle des jeux sur le Microsoft Store](https://apps.microsoft.com/detail/9PC52PMZT5VX)
 
 Pour activer les classements de la version 1.5.0, la base MySQL et l’API PHP doivent aussi être mises à jour. Le détail se trouve dans `server/mysql-api/README.md` et `server/mysql-api/GUIDE-ACCES-BASE-MYSQL.md`. Les identifiants MySQL et les clés de signature ne sont pas inclus dans les sources publiques.

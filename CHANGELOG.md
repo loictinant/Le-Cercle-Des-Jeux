@@ -1,5 +1,11 @@
 # Changements
 
+## 1.7.0
+
+- Ajout du Taquin et du Démineur, avec leurs illustrations d’accueil, leurs statistiques et leurs trophées.
+- Le défi de la semaine propose une grille commune pour chacun des sept jeux.
+- Adaptation des scripts du package Microsoft Store à la WebView UWP.
+
 ## 1.6.0 — 16 décembre 2026
 
 - Défi hebdomadaire hors ligne avec une grille par jeu.
