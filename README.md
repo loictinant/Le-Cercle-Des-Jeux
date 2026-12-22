@@ -1,8 +1,14 @@
-# Le Cercle des jeux — version 1.7.0
+# Le Cercle des jeux — version 1.8.0
 
-Sept jeux de réflexion en français : sudoku, mots croisés, mots fléchés, mots mêlés, mémory, taquin et démineur. Les niveaux solo fonctionnent hors ligne. Les comptes et classements en ligne sont facultatifs.
+Neuf jeux de réflexion en français, dont le Nonogramme et Les Ponts. Les niveaux solo fonctionnent hors ligne. Les comptes et classements en ligne sont facultatifs.
 
 ![Aperçu du menu d’accueil du jeu](LeCercleDesJeux-accueil-3d-v1.2.0.png)
+
+## Version 1.8.0
+
+- Nonogramme : déduisez les cases pleines des indices en marge pour révéler un dessin.
+- Les Ponts : connectez les îles en respectant le nombre de ponts indiqué sur chacune.
+- Les deux jeux rejoignent le défi de la semaine. L’accueil utilise des cartes plus courtes et des vignettes carrées.
 
 ## Version 1.7.0
 
@@ -26,6 +32,7 @@ Sept jeux de réflexion en français : sudoku, mots croisés, mots fléchés, mo
 ## Télécharger
 
 - [EXE d’essai Windows x64 et fichiers nécessaires](https://github.com/loictinant/Le-Cercle-Des-Jeux/releases/tag/v1.5.0-essai)
+- [Sources de la version 1.8.0](LeCercleDesJeux-GitHubSource-v1.8.0.zip)
 - [Sources de la version 1.7.0](LeCercleDesJeux-GitHubSource-v1.7.0.zip)
 - [Sources de la version 1.6.0](LeCercleDesJeux-GitHubSource-v1.6.0.zip)
 - [Sources Windows, Android, API PHP/MySQL et guide de base de données](LeCercleDesJeux-GitHubSource-v1.5.0.zip)

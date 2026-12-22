@@ -1,5 +1,11 @@
 # Changements
 
+## 1.8.0
+
+- Ajout du Nonogramme et des Ponts, avec trois difficultés, les sauvegardes et le défi hebdomadaire.
+- Accueil plus compact avec des vignettes carrées.
+- Neuf jeux et 84 trophées.
+
 ## 1.7.0
 
 - Ajout du Taquin et du Démineur, avec leurs illustrations d’accueil, leurs statistiques et leurs trophées.

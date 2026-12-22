@@ -1,0 +1,28 @@
+name: Build Microsoft Store package 1.8.0
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Extract release sources
+        shell: pwsh
+        run: Expand-Archive -LiteralPath 'LeCercleDesJeux-GitHubSource-v1.8.0.zip' -DestinationPath 'game'
+      - name: Build Store upload package
+        shell: pwsh
+        run: '& ./game/Plateformes/WindowsStore/build.ps1 -BuildLabel Store-1.8.0-CI -BundlePlatforms ''x64|arm64'''
+      - name: Save Store upload package
+        uses: actions/upload-artifact@v4
+        with:
+          name: LeCercleDesJeux-Store-1.8.0
+          path: deliverables/LeCercleDesJeux/Windows/Store-1.8.0-CI/**/*upload
+          if-no-files-found: error
