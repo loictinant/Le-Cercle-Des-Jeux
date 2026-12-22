@@ -1,5 +1,9 @@
 # Changements
 
+## 1.8.1
+
+- Nouvelles illustrations carrées pour les neuf vignettes et l’image principale de l’accueil.
+
 ## 1.8.0
 
 - Ajout du Nonogramme et des Ponts, avec trois difficultés, les sauvegardes et le défi hebdomadaire.

@@ -1,8 +1,10 @@
-# Le Cercle des jeux — version 1.8.0
+# Le Cercle des jeux — version 1.8.1
 
 Neuf jeux de réflexion en français, dont le Nonogramme et Les Ponts. Les niveaux solo fonctionnent hors ligne. Les comptes et classements en ligne sont facultatifs.
 
-![Aperçu du menu d’accueil du jeu](LeCercleDesJeux-accueil-3d-v1.2.0.png)
+## Version 1.8.1
+
+- Les neuf vignettes et l’illustration principale sont composées au format carré et affichées en entier dans l’accueil compact.
 
 ## Version 1.8.0
 
@@ -32,6 +34,7 @@ Neuf jeux de réflexion en français, dont le Nonogramme et Les Ponts. Les nivea
 ## Télécharger
 
 - [EXE d’essai Windows x64 et fichiers nécessaires](https://github.com/loictinant/Le-Cercle-Des-Jeux/releases/tag/v1.5.0-essai)
+- [Sources de la version 1.8.1](LeCercleDesJeux-GitHubSource-v1.8.1.zip)
 - [Sources de la version 1.8.0](LeCercleDesJeux-GitHubSource-v1.8.0.zip)
 - [Sources de la version 1.7.0](LeCercleDesJeux-GitHubSource-v1.7.0.zip)
 - [Sources de la version 1.6.0](LeCercleDesJeux-GitHubSource-v1.6.0.zip)
