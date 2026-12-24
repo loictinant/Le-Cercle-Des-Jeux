@@ -1,5 +1,11 @@
 # Changements
 
+## 1.11.0
+
+- Huit jeux supplémentaires pour le mode solo et le défi hebdomadaire.
+- Jeux rangés en cinq catégories, avec des filtres et des illustrations carrées.
+- Accès directs aux classements et aux résultats personnels.
+
 ## 1.10.0
 
 - Ajout du Kakuro et des Anagrammes au mode solo et au défi hebdomadaire.

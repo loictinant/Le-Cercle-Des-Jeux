@@ -1,6 +1,12 @@
-# Le Cercle des jeux — version 1.10.0
+# Le Cercle des jeux — version 1.11.0
 
-Onze jeux de réflexion en français, dont le Kakuro et les Anagrammes. Les niveaux solo fonctionnent hors ligne. Les classements des défis quotidiens et des niveaux solo sont consultables sans compte.
+Dix-neuf jeux de réflexion en français, répartis en cinq catégories. Les niveaux solo fonctionnent hors ligne. Les classements des défis quotidiens et des niveaux solo sont consultables sans compte.
+
+## Version 1.11.0
+
+- Huit nouveaux jeux : Grille binaire, Calcul cible, Code secret, Lumières, Les Tours, Chemin des cases, L’Intrus et Chaîne de mots.
+- Un accueil animé avec cinq catégories, des filtres et de petites vignettes carrées affichées en entier.
+- Les accès Jeux, Classements et Mes résultats sont dans l’en-tête. Les visiteurs peuvent consulter les classements sans compte.
 
 ## Version 1.10.0
 
