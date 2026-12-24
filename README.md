@@ -1,6 +1,18 @@
-# Le Cercle des jeux — version 1.8.1
+# Le Cercle des jeux — version 1.10.0
 
-Neuf jeux de réflexion en français, dont le Nonogramme et Les Ponts. Les niveaux solo fonctionnent hors ligne. Les comptes et classements en ligne sont facultatifs.
+Onze jeux de réflexion en français, dont le Kakuro et les Anagrammes. Les niveaux solo fonctionnent hors ligne. Les classements des défis quotidiens et des niveaux solo sont consultables sans compte.
+
+## Version 1.10.0
+
+- Kakuro : remplissez les grilles pour obtenir les sommes indiquées, sans répéter de chiffre dans une suite.
+- Anagrammes : retrouvez plusieurs mots français à l’aide de leurs lettres mélangées et de leurs définitions.
+- Les deux jeux rejoignent le défi de la semaine et proposent trois difficultés, les indices et la reprise de partie.
+
+## Version 1.9.0
+
+- Deux accès sur l’accueil pour créer un compte ou se connecter par code e-mail.
+- Classements quotidiens et solo consultables sans compte, avec un accès à l’inscription pour y participer.
+- Coins arrondis sur les vignettes carrées de l’accueil.
 
 ## Version 1.8.1
 
@@ -34,6 +46,7 @@ Neuf jeux de réflexion en français, dont le Nonogramme et Les Ponts. Les nivea
 ## Télécharger
 
 - [EXE d’essai Windows x64 et fichiers nécessaires](https://github.com/loictinant/Le-Cercle-Des-Jeux/releases/tag/v1.5.0-essai)
+- [Sources de la version 1.10.0](LeCercleDesJeux-GitHubSource-v1.10.0.zip)
 - [Sources de la version 1.8.1](LeCercleDesJeux-GitHubSource-v1.8.1.zip)
 - [Sources de la version 1.8.0](LeCercleDesJeux-GitHubSource-v1.8.0.zip)
 - [Sources de la version 1.7.0](LeCercleDesJeux-GitHubSource-v1.7.0.zip)

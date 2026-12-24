@@ -1,5 +1,16 @@
 # Changements
 
+## 1.10.0
+
+- Ajout du Kakuro et des Anagrammes au mode solo et au défi hebdomadaire.
+- Onze jeux et 96 trophées.
+
+## 1.9.0
+
+- Accès séparés pour créer un compte ou se connecter par code e-mail.
+- Classements quotidiens et solo consultables sans inscription.
+- Coins arrondis sur les images carrées de l’accueil.
+
 ## 1.8.1
 
 - Nouvelles illustrations carrées pour les neuf vignettes et l’image principale de l’accueil.
