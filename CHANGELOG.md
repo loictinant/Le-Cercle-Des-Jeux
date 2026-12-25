@@ -1,5 +1,10 @@
 # Changements
 
+## 1.11.1
+
+- Rendu et commandes Windows alignés avec le navigateur grâce à WebView2.
+- Migration de la progression, des sauvegardes et des réglages locaux.
+
 ## 1.11.0
 
 - Huit jeux supplémentaires pour le mode solo et le défi hebdomadaire.

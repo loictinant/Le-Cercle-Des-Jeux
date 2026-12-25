@@ -1,6 +1,11 @@
-# Le Cercle des jeux — version 1.11.0
+# Le Cercle des jeux — version 1.11.1
 
 Dix-neuf jeux de réflexion en français, répartis en cinq catégories. Les niveaux solo fonctionnent hors ligne. Les classements des défis quotidiens et des niveaux solo sont consultables sans compte.
+
+## Version 1.11.1
+
+- L’application Microsoft Store utilise Microsoft Edge WebView2 et reprend le rendu, les menus et les interactions du navigateur.
+- La mise à jour reprend les données locales de la version Windows précédente.
 
 ## Version 1.11.0
 
