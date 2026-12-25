@@ -28,3 +28,31 @@ jobs:
           name: LeCercleDesJeux-Store-1.11.1
           path: deliverables/LeCercleDesJeux/Windows/Store-1.11.1-CI/**/*upload
           if-no-files-found: error
+
+  smoke-package:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract release sources
+        shell: pwsh
+        run: Expand-Archive -LiteralPath 'LeCercleDesJeux-GitHubSource-v1.11.1.zip' -DestinationPath 'game'
+      - name: Build isolated Windows test app
+        shell: pwsh
+        run: |
+          $project = Join-Path (Get-Location) 'game/Plateformes/WindowsStore'
+          $manifest = Join-Path $project 'Package.appxmanifest'
+          $xml = [IO.File]::ReadAllText($manifest)
+          $xml = $xml.Replace('Name="TINANTLOIC.LeCercledesjeux"','Name="TINANTLOIC.LeCercledesjeux.QA"').Replace('DisplayName="Le Cercle des jeux"','DisplayName="Le Cercle des jeux QA"').Replace('<DisplayName>Le Cercle des jeux</DisplayName>','<DisplayName>Le Cercle des jeux QA</DisplayName>')
+          [IO.File]::WriteAllText($manifest,$xml)
+          $vswhere = 'C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe'
+          $vsPath = & $vswhere -products * -requires Microsoft.VisualStudio.Workload.Universal -property installationPath
+          $msbuild = Join-Path $vsPath 'MSBuild/Current/Bin/MSBuild.exe'
+          $output = Join-Path (Get-Location) 'smoke-package'
+          & $msbuild (Join-Path $project 'LeCercleDesJeux.Windows.csproj') /restore /t:Rebuild /verbosity:minimal /p:Configuration=Debug /p:Platform=x64 /p:GenerateAppxPackageOnBuild=true /p:AppxPackageSigningEnabled=false /p:UseDotNetNativeToolchain=false /p:UapAppxPackageBuildMode=SideloadOnly /p:AppxBundle=Never "/p:AppxPackageDir=$output\"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+      - name: Save isolated test package
+        uses: actions/upload-artifact@v4
+        with:
+          name: LeCercleDesJeux-QA-1.11.1
+          path: smoke-package/**/*
+          if-no-files-found: error
